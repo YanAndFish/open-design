@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "leica-camera-mrj9rq91",
+  "title": "Leica Camera 中国官网设计系统使用说明",
+  "version": "0.1.0",
+  "description": "--- name: leica-camera-cn-design-system description: 使用 Leica Camera 中国官网设计系统创建或评审网页、营销物料、演示文稿、邮件与表单。 ---",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

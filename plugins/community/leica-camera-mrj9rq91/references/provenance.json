@@ -1,0 +1,19 @@
+{
+  "candidateId": "d8881682-9cea-4f83-a4a7-3637601b9dc3",
+  "projectId": "brand-leica-camera-dc5620",
+  "runId": "9c31b202-1a26-4574-9db8-c2aa092da9bb",
+  "conversationId": "89eb550a-7894-42d2-a8bf-c81c1a0367f3",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1783949488935
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 1672,
+      "copied": true
+    }
+  ]
+}
